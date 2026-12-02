@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Required profile files exist
         run: |
@@ -27,7 +27,7 @@ jobs:
       - name: README has key sections
         run: |
           set -euo pipefail
-          for section in "Featured Projects" "Tech Stack" "Connect"; do
+          for section in "Featured Projects" "Technology Stack" "Work With Us"; do
             if ! grep -q "$section" README.md; then
               echo "README.md missing section: $section"
               exit 1
