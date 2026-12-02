@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Heitech — Engineering Studio">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1526"/>
+      <stop offset="100%" stop-color="#0A1F2E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#0EA5E9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)" opacity="0.55"/>
+  <circle cx="980" cy="80" r="180" fill="url(#orb)"/>
+  <circle cx="180" cy="300" r="140" fill="url(#orb)" opacity="0.7"/>
+
+  <rect x="36" y="36" width="1128" height="288" fill="none" stroke="#1E293B" stroke-width="1"/>
+  <path d="M36 72 H72 M36 72 V108" fill="none" stroke="#14B8A6" stroke-width="2"/>
+  <path d="M1164 72 H1128 M1164 72 V108" fill="none" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M36 288 H72 M36 288 V252" fill="none" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M1164 288 H1128 M1164 288 V252" fill="none" stroke="#14B8A6" stroke-width="2"/>
+
+  <g stroke="#334155" stroke-width="1" fill="none" opacity="0.9">
+    <path d="M820 120 L900 160 L980 130 L1040 190"/>
+    <path d="M860 220 L900 160 L940 230"/>
+    <path d="M980 130 L1010 90"/>
+  </g>
+  <g>
+    <circle cx="820" cy="120" r="4" fill="#14B8A6"/>
+    <circle cx="900" cy="160" r="5" fill="#38BDF8"/>
+    <circle cx="980" cy="130" r="4" fill="#14B8A6"/>
+    <circle cx="1040" cy="190" r="3.5" fill="#94A3B8"/>
+    <circle cx="860" cy="220" r="3.5" fill="#94A3B8"/>
+    <circle cx="940" cy="230" r="3.5" fill="#14B8A6"/>
+    <circle cx="1010" cy="90" r="3" fill="#38BDF8"/>
+  </g>
+
+  <text x="72" y="148" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1.5" fill="#F8FAFC">Heitech</text>
+  <rect x="72" y="168" width="120" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="72" y="214" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="500" fill="#E2E8F0">Engineering studio for AI systems, SaaS, and secure backends</text>
+  <text x="72" y="252" font-family="Consolas, Menlo, Monaco, monospace" font-size="14" letter-spacing="2" fill="#94A3B8">TYPESCRIPT · PYTHON · GO · PHP · INFRASTRUCTURE</text>
+
+  <rect x="72" y="286" width="12" height="12" fill="#14B8A6">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="96" y="297" font-family="Consolas, Menlo, Monaco, monospace" font-size="13" fill="#64748B">AALBORG · AVAILABLE FOR ENGAGEMENT</text>
+</svg>
