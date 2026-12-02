@@ -15,11 +15,18 @@
   <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=22&duration=3400&pause=1000&color=14B8A6&center=true&vCenter=true&multiline=true&width=720&height=60&lines=Heitech+%C2%B7+Engineering+Studio;AI+Systems+%7C+SaaS+%7C+Backend+Infrastructure" alt="Heitech · Engineering Studio — AI Systems, SaaS, Backend Infrastructure" />
 </div>
 
+
 <div align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
 
 ## About Heitech
+<div align="center">
+  <a href="https://github.com/prime-consult">
+    <img src="https://komarev.com/ghpvc/?username=prime-consult&label=Profile+views&color=14B8A6&style=for-the-badge" alt="Dynamic GitHub profile views by others" />
+  </a>
+</div>
+
 
 **Heitech** is a software engineering studio led by **William Hein**. We design and ship production systems for startups and scale-ups — from the first commit through containerized release — across **Europe and the Americas**.
 
