@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <a href="https://heitech.dk">
+  <a href="https://my-porftolio-two.vercel.app">
     <img src="./assets/banner.svg?v=heitech" alt="Heitech — Engineering studio for AI systems, SaaS, and secure backends" width="100%" />
   </a>
 </div>
@@ -21,13 +21,12 @@
 
 ## About Heitech
 
-**[Heitech](https://heitech.dk)** is a software engineering studio led by **William Hein**. We design and ship production systems for startups and scale-ups — from the first commit through containerized release — across **Europe and the Americas**.
+**Heitech** is a software engineering studio led by **William Hein**. We design and ship production systems for startups and scale-ups — from the first commit through containerized release — across **Europe and the Americas**.
 
 We specialize in AI-powered products, durable SaaS platforms, and secure backend infrastructure. Engagements are remote-first, delivery-focused, and built for international collaboration.
 
 | | |
 | --- | --- |
-| **Studio** | [heitech.dk](https://heitech.dk) |
 | **Based in** | Aalborg, Denmark · shipping since May 2021 |
 | **Clients** | Startups, product teams, and technical partners in Europe &amp; North America |
 | **Engagement** | Custom builds · consulting · long-term engineering collaboration |
@@ -265,7 +264,6 @@ Looking for a studio that can design, build, and ship production software across
 
 | | |
 | --- | --- |
-| **Studio** | [heitech.dk](https://heitech.dk) |
 | **Start a conversation** | [william.prime.talent@gmail.com](mailto:william.prime.talent@gmail.com) |
 | **See the work** | [Portfolio](https://my-porftolio-two.vercel.app) |
 | **Connect** | [LinkedIn](https://linkedin.com/in/hein-william) · [GitHub](https://github.com/prime-consult) |
@@ -277,8 +275,8 @@ Looking for a studio that can design, build, and ship production software across
     <img src="https://img.shields.io/badge/Start_a_project-14B8A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Start a project" />
   </a>
   &nbsp;
-  <a href="https://heitech.dk">
-    <img src="https://img.shields.io/badge/Visit_Heitech-0B1220?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Visit Heitech" />
+  <a href="https://my-porftolio-two.vercel.app">
+    <img src="https://img.shields.io/badge/View_portfolio-0B1220?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="View portfolio" />
   </a>
   <br /><br />
   <img src="./assets/divider.svg" alt="" width="60%" />
