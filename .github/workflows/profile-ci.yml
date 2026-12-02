@@ -1,0 +1,36 @@
+﻿name: Profile CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Required profile files exist
+        run: |
+          set -euo pipefail
+          for f in README.md ACHIEVEMENTS.md PROFILE-CHECKLIST.md LICENSE; do
+            if [ ! -f "$f" ]; then
+              echo "Missing required file: $f"
+              exit 1
+            fi
+            echo "OK: $f"
+          done
+
+      - name: README has key sections
+        run: |
+          set -euo pipefail
+          for section in "Featured Projects" "Tech Stack" "Connect"; do
+            if ! grep -q "$section" README.md; then
+              echo "README.md missing section: $section"
+              exit 1
+            fi
+            echo "OK section: $section"
+          done
